@@ -1,0 +1,17 @@
+# Sensitive Data
+.env
+.venv20
+
+# Large Binary Files (Optional - but keeps GitHub fast)
+ # models/*.pkl
+ data/*.csv
+
+# Python System Files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Python files other purpose
+TradingBot.py
+Fix_bug_option2.py
